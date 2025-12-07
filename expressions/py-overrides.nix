@@ -64,5 +64,5 @@
     src = cq-cli-src;
   };
 
-  yacv-server = self.callPackage ./yacv/server.nix {};
+  yacv-server = self.callPackage ./yacv {};
 }
